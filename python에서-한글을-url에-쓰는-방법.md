@@ -1,5 +1,5 @@
 
-# python에서 한글을 url에 쓰는 방법
+# 
 
 `
 import webbrowser as wb
