@@ -54,6 +54,9 @@ sudo blkid
 ### APFS 파티션을 임시로 mount 한다
 <pre>
 sudo apfs-fuse -o allow_other /dev/sdb2 /media/macos
+또는
+sudo /usr/local/bin/apfs-fuse /usr/sbin/mount.apfs
+sudo mount -t apfs -o allow_other /dev/sdb2 /media/macos
 </pre>
 
 ### 항구적으로 사용하기 위해서는 /etc/fstab을 수정한다.
