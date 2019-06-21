@@ -47,10 +47,13 @@ sudo mkdir -p /media/macos
 
 ### 마운트할 파트션을 확인한다
 <pre>
-fdisk -l
+sudo blkid
 </pre>
+실행한 결과 중에 TYPE="apfs"를 확인
 
-### APFS 파티션을 mount 한다
+### APFS 파티션을 임시로 mount 한다
 <pre>
 sudo apfs-fuse -o allow_other /dev/sdb2 /media/macos
 </pre>
+
+### 항구적으로 사용하기 위해서는 /etc/fstab을 수정한다.
